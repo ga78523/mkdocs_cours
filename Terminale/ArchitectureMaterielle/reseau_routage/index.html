@@ -3577,11 +3577,23 @@ L'adresse de diffusion se calcule par l'opération suivante : (adresse du résea
 </div>
 <div class="admonition example">
 <p class="admonition-title">Exercice 1:</p>
-<p>Un ordinateur possède sur un réseau l'adresse IP suivante : 192.168. 0.17. Son masque de sous-réseau est 255.255.255.0. puis  255.255.255.7. et enfin  255.255.0.0.</p>
-<p><em>1.</em> Traduire l'adresse de l'ordinateur ainsi que celles des masques en binaire dans les trois cas.</p>
-<p><em>2.</em> Déterminer l'adresse du sous-réseau et l'adresse de broadcast dans les trois cas précédents.</p>
-<p><em>3.</em> Écrire en notation CIDR ses masques de sous-réseau.</p>
-<p><em>4.</em> Combien d'ordinateurs peut on adresser sur ses réseaux ?</p>
+<p>Un poste informatique est configuré avec l'adresse IPv4 192.168.0.17. On souhaite étudier sa configuration réseau selon trois masques de sous-réseau distincts :</p>
+<p>Cas 1 : 255.255.255.0</p>
+<p>Cas 2 : 255.255.255.248 </p>
+<p>Cas 3 : 255.255.0.0</p>
+<p>Questions :</p>
+<ol>
+<li>
+<p>Conversion binaire : Convertir l'adresse IP de l'ordinateur ainsi que chacun des trois masques de sous-réseau en notation binaire.</p>
+</li>
+<li>
+<p>Adresses caractéristiques : Pour chacun des trois cas, déterminer l'adresse réseau et l'adresse de diffusion (broadcast).</p>
+</li>
+<li>
+<p>Notation CIDR : Exprimer l'adresse IP accompagnée de son masque en notation CIDR (ex. 192.168.0.17/24) pour chaque configuration.</p>
+</li>
+</ol>
+<p>4.Capacité d'adressage : Calculer le nombre maximal d'hôtes (ordinateurs) utilisables sur chacun de ces trois sous-réseaux.</p>
 </div>
 <h2 id="problematique-du-routage">Problématique du routage<a class="headerlink" href="#problematique-du-routage" title="Permanent link">&num;</a></h2>
 <figure>
