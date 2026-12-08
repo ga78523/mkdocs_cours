@@ -3765,35 +3765,40 @@ Table de routage simplifiée du routeur A
 <li>Pour atteindre le réseau 10.0.0.0/8, il envoie les paquets au routeur G (adresse 192.168.7.2/24).</li>
 </ul>
 <figure>
-<p>Néanmoins, on peut résumer les informations de la tables de routage du routeur A comme indiqué ci-dessous :</p>
+<p>On peut résumer les informations de la tables de routage du routeur A comme indiqué ci-dessous :</p>
 <table>
 <thead>
 <tr>
-<th><strong>Réseau</strong></th>
-<th><strong>Moyen de l'atteindre</strong></th>
-<th><strong>Métrique</strong></th>
+<th>IP destination</th>
+<th>Interface</th>
+<th>Passerelle</th>
+<th>Métrique (RIP)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>172.168.0.0/16</td>
 <td>eth0</td>
-<td>0</td>
-</tr>
-<tr>
-<td>192.168.7.0/24</td>
-<td>eth1</td>
-<td>0</td>
+<td>directement connecté</td>
+<td>1</td>
 </tr>
 <tr>
 <td>172.169.0.0/16</td>
 <td>eth2</td>
-<td>0</td>
+<td>directement connecté</td>
+<td>1</td>
+</tr>
+<tr>
+<td>192.168.7.0/24</td>
+<td>eth1</td>
+<td>directement connecté</td>
+<td>1</td>
 </tr>
 <tr>
 <td>10.0.0.0/8</td>
-<td>192.168.7.2/24</td>
-<td>1</td>
+<td>eth1</td>
+<td>192.168.7.2</td>
+<td>2</td>
 </tr>
 </tbody>
 </table>
