@@ -2748,6 +2748,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#protocole-de-communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Protocole de communication
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#problematique-du-routage" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3359,6 +3370,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#protocole-de-communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Protocole de communication
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#problematique-du-routage" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3597,6 +3619,44 @@ L'adresse de diffusion se calcule par l'opération suivante : (adresse du résea
 </li>
 </ol>
 </div>
+<h2 id="protocole-de-communication">Protocole de communication<a class="headerlink" href="#protocole-de-communication" title="Permanent link">&num;</a></h2>
+<p>Les bits transmis d'un ordinateur à un autre contiennent, en plus des données utiles (le mot «bonjour» dans un email), une multitude de données (tout aussi utiles) qui vont aider à l'acheminement de ces bits au bon endroit, puis au bon ordinateur, puis au bon logiciel. Les différents protocoles qui régissent cette transmission sont regroupés dans ce qui est appelé un modèle. Deux modèles synthétisent ces protocoles :</p>
+<ul>
+<li>le modèle Internet (ou modèle TCP/IP, 1974), organisé en 4 couches : liaison, réseau, transport, application.</li>
+<li>le modèle OSI (Open Systems Interconnection, 1984), organisé en 7 couches : physique, liaison, réseau, transport, session, présentation,application.</li>
+</ul>
+<figure>
+<p><img alt="osi" src="../img_routage/OSI.png" /></p>
+</figure>
+<p>Ces deux modèles coïncident suivant le schéma ci-dessus. Ce sont des modèles théoriques et d'une certaine rigidité. Leur utilisation dans la pratique est parfois plus floue, avec des protocoles sur plusieurs couches.</p>
+<p>Lors de son émission, un message va subir successivement toutes les transformations effectuées par chaque couche, depuis sa création (couche 7) jusqu'à sa transmission physique (couche 1).</p>
+<p>Lorsque ce même message sera réceptionné, les transformations seront effectuées dans l'ordre inverse, jusqu'à la présentation du message au destinataire.</p>
+<ul>
+<li>
+<p>couches 7-6-5 — couches application-présentation-session : Ces couches (réunies dans le modèle Internet en une couche unique «application» ) regroupent les protocoles nécessaires à la bonne mise en forme d'un message (au sens large) avant sa transmission. Ces protocoles peuvent être de nature très différente : protocole HTTP pour la transmisson de pages web, protocole FTP pour le transfert de fichiers, protocoles POP ou IMAP pour le courrier électronique...</p>
+</li>
+<li>
+<p>couche 4 — couche transport : le protocole majeur de cette couche est le protocole TCP :</p>
+<ul>
+<li>il s'assure par SYN-ACK que l'émetteur et le récepteur sont prêts à échanger des messages.</li>
+<li>il découpe en segments numérotés le message à transmettre (côté émetteur) ou bien recompose le message total en remettant les segments dans l'ordre (côté récepteur).
+Les éléments échangés avec la couche inférieure sont des segments.</li>
+<li>couche 3 — couche réseau : c'est la couche où chaque segment numéroté est encapsulé dans un paquet qui, suivant le protocole IP, va contenir son adresse source et son adresse de destination. C'est à ce niveau que se décide si le message doit rester dans le réseau local ou être envoyé sur un autre réseau via la passerelle du routeur.
+Les éléments échangés avec la couche inférieure sont des paquets.</li>
+</ul>
+</li>
+<li>
+<p>couche 2 — couche liaison :
+C'est l'encapsulation finale du message. Suivant le protocole Ethernet, les informations sont transmises d'une carte réseau à une autre, grâce à leur adresse MAC (Media Access Controler).
+Les éléments échangés avec la couche inférieure sont des trames.</p>
+</li>
+<li>
+<p>couche 1 — couche physique :
+C'est la couche où le message est transmis physiquement d'un point à un autre. Par signal lumineux (fibre optique), par ondes (wifi), par courant électrique (Ethernet)... Les éléments transmis sont les bits.</p>
+</li>
+</ul>
+<p>Lors de son parcours, une trame peut être partiellement décapsulée et remonter à la couche 3, avant de redescendre et de continuer son chemin. C'est le cas notamment lors du passage dans un routeur. Mais jamais, lors de son acheminement, le contenu réel du message n'est ouvert : les paquets transmis sont acheminés de manière identique, qu'ils contiennent les éléments constitutifs d'une vidéo YouTube ou d'un email à votre cousin.</p>
+<p>Ce principe fondateur, actuellement menacé par certains acteurs politiques et industriels, est connu sous l'expression «la neutralité du net».</p>
 <h2 id="problematique-du-routage">Problématique du routage<a class="headerlink" href="#problematique-du-routage" title="Permanent link">&num;</a></h2>
 <figure>
 <p><img alt="Exemple réseau 1" src="../img_routage/img1.png" /></p>
