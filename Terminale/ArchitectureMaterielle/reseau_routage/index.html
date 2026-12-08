@@ -3805,7 +3805,7 @@ Table de routage simplifiée du routeur A
 <p class="admonition-title">Exercice 4 :</p>
 <p>Déterminez la table de routage du routeur G (sans tenir compte de la colonne métrique pour le moment).</p>
 </div>
-<p>Dans des réseaux complexes, chaque routeur possède une table de routage avec de nombreuses lignes. En effet, chaque routeur doit savoir vers quelle interface réseau envoyer un paquet pour qu'il atteigne sa destination. Il peut y avoir plusieurs chemins possibles, et le routeur choisira celui avec la métrique la plus faible (chemin le plus court).</p>
+<p>Dans des réseaux complexes, chaque routeur possède une table de routage avec de nombreuses lignes. En effet, chaque routeur doit savoir vers quelle interface réseau envoyer un paquet pour qu'il atteigne sa destination. </p>
 <h3 id="methodes-de-remplissage-de-la-table-de-routage">Méthodes de remplissage de la table de routage<a class="headerlink" href="#methodes-de-remplissage-de-la-table-de-routage" title="Permanent link">&num;</a></h3>
 <p>Il existe 2 méthodes pour remplir la table de routage :</p>
 <ol>
@@ -3826,28 +3826,14 @@ Table de routage simplifiée du routeur A
 <p><strong>Quand plusieurs chemins vers une même destination sont possibles, le protocole préférera celui dont la métrique
 est la plus faible.</strong></p>
 <h3 id="le-protocole-rip-routing-information-protocol">Le protocole RIP (Routing Information Protocol)<a class="headerlink" href="#le-protocole-rip-routing-information-protocol" title="Permanent link">&num;</a></h3>
-<p>Au départ, les tables de routage contiennent uniquement les réseaux qui sont directement reliés au routeur (dans notre
-exemple ci-dessus, à l’origine, la table de routage de A contient uniquement les réseaux 172.168.0.0/16, 192.168.7.0/24 et
-172.169.0.0/16).</p>
+<p>Le protocole RIP est un protocole de routage à vecteur de distance qui échange des informations de routage entre routeurs voisins pour optimiser les chemins en fonction du nombre de sauts.</p>
 <p>Chaque routeur envoie périodiquement (toutes les 30 secondes) à tous ses voisins (routeurs adjacents) un message.</p>
-<p>Ce message contient la liste de tous les réseaux qu’il connait (dans l’exemple ci-dessus, le routeur A envoie un message
-au routeur G avec les informations suivantes : "je connais les réseaux 172.168.0.0/16, 192.168.7.0/24 et 172.169.0.0/16".
-De la même manière G envoie un message à A avec les informations suivantes : "je connais les réseaux 192.168.7.0/24
-et 10.0.0.0/8"). À la fin de cet échange, les routeurs mettent à jour leur table de routage avec les informations reçues
-(dans l’exemple ci-dessus, le routeur A va pouvoir ajouter le réseau 10.0.0.0/8 à sa table de routage. Le routeur A "sait"
-maintenant qu’un paquet à destination du réseau 10.0.0.0/8 devra transiter par le routeur G). Pour renseigner la colonne
-"métrique", le protocole utilise le nombre de sauts (ou « hops » en anglais), autrement dit, le nombre de routeurs qui
-doivent être traversés pour atteindre le réseau cible (dans la table de routage de A, on aura donc une métrique de 1 pour
-le réseau 10.0.0.0/8 car depuis A il est nécessaire de traverser le routeur G pour atteindre le réseau 10.0.0.0/8)
-Le protocole RIP s’appuie sur l’algorithme de Bellman-Ford (algorithme qui permet de calculer les plus courts chemins
+<p>Ce message contient la liste de tous les réseaux qu’il connait. À la fin de cet échange, les routeurs mettent à jour leur table de routage avec les informations reçues.</p>
+<p>Pour renseigner la colonne "métrique", le protocole utilise le nombre de sauts (ou « hops » en anglais), autrement dit, le nombre de routeurs qui doivent être traversés pour atteindre le réseau cible.</p>
+<p>Le protocole RIP s’appuie sur l’algorithme de Bellman-Ford (algorithme qui permet de calculer les plus courts chemins
 dans un graphe).</p>
 <p><strong>Limitations de RIP :</strong></p>
 <p>Pour éviter les boucles de routage, le nombre de sauts est fixé, en général à 64,  c'est le TTL pour TimeToLive. Au-delà, les paquets sont supprimés.</p>
-<p>RIP ne prend en compte que la distance entre deux machines en ce qui concerne le saut, mais il ne considère pas l’état
-de la liaison afin de choisir la meilleure bande passante possible. Si l’on considère un réseau composé de trois routeurs A,
-B et C, reliés en triangle, RIP préférera passer par la liaison directe A-B même si la bande passante n’est que de 56 kbit/s
-alors qu’elle est de 10 Gbit/s entre A et C et C et B.
-Ces limitations sont corrigées dans le protocole OSPF.</p>
 <div class="admonition example">
 <p class="admonition-title">Exercice 5 : Protocole RIP</p>
 <p>Soit le réseau suivant :</p>
