@@ -3842,7 +3842,7 @@ le réseau 10.0.0.0/8 car depuis A il est nécessaire de traverser le routeur G 
 Le protocole RIP s’appuie sur l’algorithme de Bellman-Ford (algorithme qui permet de calculer les plus courts chemins
 dans un graphe).</p>
 <p><strong>Limitations de RIP :</strong></p>
-<p>Pour éviter les boucles de routage, le nombre de sauts est limité à 15 (c'est le TTL pour TimeToLive). Au-delà, les paquets sont supprimés.</p>
+<p>Pour éviter les boucles de routage, le nombre de sauts est fixé, en général à 64,  c'est le TTL pour TimeToLive. Au-delà, les paquets sont supprimés.</p>
 <p>RIP ne prend en compte que la distance entre deux machines en ce qui concerne le saut, mais il ne considère pas l’état
 de la liaison afin de choisir la meilleure bande passante possible. Si l’on considère un réseau composé de trois routeurs A,
 B et C, reliés en triangle, RIP préférera passer par la liaison directe A-B même si la bande passante n’est que de 56 kbit/s
