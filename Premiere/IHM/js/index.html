@@ -1764,10 +1764,22 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#differentes-possibilites-de-selection-des-elements" class="md-nav__link">
+  <a href="#modifier-une-page-web-avec-javascript" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Différentes possibilités de sélection des éléments
+        Modifier une page web avec JavaScript
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Modifier une page web avec JavaScript">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#selectionner-des-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sélectionner des éléments
       
     </span>
   </a>
@@ -1775,10 +1787,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#detection-des-evenements-du-dom-dom-events" class="md-nav__link">
+  <a href="#agir-sur-un-element" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Détection des évènements du DOM : DOM events
+        Agir sur un élément
       
     </span>
   </a>
@@ -1786,13 +1798,40 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#lignes-a-tester" class="md-nav__link">
+  <a href="#reagir-aux-evenements" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lignes à tester
+        Réagir aux évènements
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-tester-dans-la-console" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        À tester dans la console
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exercice-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 7
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -3221,7 +3260,7 @@
   <span class="md-ellipsis">
     
   
-    DNMADE
+    Conservation_pigments
   
 
     
@@ -3697,10 +3736,22 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#differentes-possibilites-de-selection-des-elements" class="md-nav__link">
+  <a href="#modifier-une-page-web-avec-javascript" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Différentes possibilités de sélection des éléments
+        Modifier une page web avec JavaScript
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Modifier une page web avec JavaScript">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#selectionner-des-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sélectionner des éléments
       
     </span>
   </a>
@@ -3708,10 +3759,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#detection-des-evenements-du-dom-dom-events" class="md-nav__link">
+  <a href="#agir-sur-un-element" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Détection des évènements du DOM : DOM events
+        Agir sur un élément
       
     </span>
   </a>
@@ -3719,13 +3770,40 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#lignes-a-tester" class="md-nav__link">
+  <a href="#reagir-aux-evenements" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lignes à tester
+        Réagir aux évènements
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-tester-dans-la-console" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        À tester dans la console
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exercice-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 7
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -4161,107 +4239,183 @@ activité principale est la définition de gestionnaires d’évènements.</p>
 <p>Ces gestionnaires d’évènements peuvent modifier librement l’arbre représentant le document.</p>
 <p>Ajouter ou supprimer des nœuds dans l’arbre correspond à ajouter ou supprimer les balises correspondant dans le document (encore une fois le fichier original, qu’il soit stocké localement ou sur un serveur n’est pas modifié). Les attributs des balises peuvent aussi être modifiés. Parmi ces attributs, la modification de l’attribut style permet de changer le rendu graphique de l’élément.</p>
 <p>Ces changements sont immédiatement répercutés sur l’affichage.</p>
-<h3 id="differentes-possibilites-de-selection-des-elements">Différentes possibilités de sélection des éléments<a class="headerlink" href="#differentes-possibilites-de-selection-des-elements" title="Permanent link">&num;</a></h3>
-<ul>
-<li>
-<p>Sélection d'un élément par l'arborescence du DOM .</p>
-<div class="language-Javascript highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="nb">document</span><span class="p">.</span><span class="nx">title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;Le JavaScript&quot;</span><span class="p">;</span>
+<h3 id="modifier-une-page-web-avec-javascript">Modifier une page web avec JavaScript<a class="headerlink" href="#modifier-une-page-web-avec-javascript" title="Permanent link">&num;</a></h3>
+<p>Pour modifier la page avec JavaScript, on procède toujours en deux temps :</p>
+<ol>
+<li><strong>sélectionner</strong> l'élément à modifier (le « attraper ») ;</li>
+<li><strong>agir</strong> dessus : changer son style, son contenu, etc.</li>
+</ol>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="nb">document</span><span class="p">.</span><span class="nx">getElementById</span><span class="p">(</span><span class="s1">&#39;bloc_page&#39;</span><span class="p">).</span><span class="nx">style</span><span class="p">.</span><span class="nx">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;250px&#39;</span><span class="p">;</span>
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a><span class="c1">//  └─────── 1. sélection ────────┘ └────── 2. action ─────┘</span>
 </span></code></pre></div>
-</li>
-<li>
-<p>Sélection d'un élément par l'attribut <code>id</code>. Par définition un id n'est associé qu'à un seul élément.</p>
-<div class="language-Javascript highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="nb">document</span><span class="p">.</span><span class="nx">getElementById</span><span class="p">(</span><span class="s1">&#39;bloc_page&#39;</span><span class="p">).</span><span class="nx">style</span><span class="p">.</span><span class="nx">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;250px&#39;</span><span class="p">;</span>
+<h4 id="selectionner-des-elements">Sélectionner des éléments<a class="headerlink" href="#selectionner-des-elements" title="Permanent link">&num;</a></h4>
+<p>Les exemples ci-dessous s'appliquent à cette page HTML :</p>
+<div class="language-html highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;bloc_page&quot;</span><span class="p">&gt;</span>
+</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>    <span class="p">&lt;</span><span class="nt">p</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;important&quot;</span><span class="p">&gt;</span>Un paragraphe important<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>    <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Un autre paragraphe<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>  <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+</span><span id="__span-19-6"><a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
 </span></code></pre></div>
-</li>
-<li>
-<p>Sélection de tous les éléments par l'attribut class. Le résultat est un tableau1 des différents éléments.</p>
-<div class="language-JavaScript highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="kd">let</span><span class="w"> </span><span class="nx">imagesflottantes</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">getElementsByClassName</span><span class="p">(</span><span class="s2">&quot;imagesflottantes&quot;</span><span class="p">);</span>
-</span></code></pre></div>
-</li>
-<li>
-<p>Sélection de tous les éléments par le nom de balise. Le résultat est un tableau1 des différents éléments.</p>
-<div class="language-Javascript highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="kd">let</span><span class="w"> </span><span class="nx">paragraphes</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">getElementsByTagName</span><span class="p">(</span><span class="s1">&#39;p&#39;</span><span class="p">);</span>
-</span></code></pre></div>
-</li>
-<li>
-<p>Sélection d'un élément (le 1er si il y en a plusieurs) en reprenant la syntaxe des sélecteurs CSS.</p>
-<div class="language-Javascript highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">&quot;#bloc_page&quot;</span><span class="p">).</span><span class="nx">style</span><span class="p">.</span><span class="nx">backgroundColor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;lightgrey&#39;</span><span class="p">;</span>
-</span></code></pre></div>
-</li>
-<li>
-<p>Sélection de plusieurs éléments en reprenant la syntaxe des sélecteurs CSS : le résultat est dans un tableau1.</p>
-<div class="language-Javascript highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="nb">document</span><span class="p">.</span><span class="nx">querySelectorAll</span><span class="p">(</span><span class="s2">&quot;p.important&quot;</span><span class="p">)[</span><span class="mf">0</span><span class="p">].</span><span class="nx">style</span><span class="p">.</span><span class="nx">backgroundColor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;gold&#39;</span><span class="p">;</span>
-</span></code></pre></div>
-</li>
-</ul>
-<h3 id="detection-des-evenements-du-dom-dom-events">Détection des évènements du DOM : DOM events<a class="headerlink" href="#detection-des-evenements-du-dom-dom-events" title="Permanent link">&num;</a></h3>
-<p>Quelques exemples de détection d'évènements.</p>
-<ul>
-<li>
-<p><code>onclick</code> : Le clic de la souris sur un élément</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="o">&lt;</span><span class="nx">h1</span><span class="w"> </span><span class="nx">onclick</span><span class="o">=</span><span class="s2">&quot;this.innerHTML = &#39;Ooops!&#39;&quot;</span><span class="o">&gt;</span><span class="nx">Click</span><span class="w"> </span><span class="nx">on</span><span class="w"> </span><span class="k">this</span><span class="w"> </span><span class="nx">text</span><span class="o">!&lt;</span><span class="err">/h1&gt;</span>
-</span></code></pre></div>
-</li>
-<li>
-<p><code>ondblclick</code>: le double-clic de la souris sur un élément</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="o">&lt;</span><span class="nx">h1</span><span class="w"> </span><span class="nx">onclick</span><span class="o">=</span><span class="s2">&quot;this.innerHTML = &#39;Ooops! Ooops!&#39;&quot;</span><span class="o">&gt;</span><span class="nx">Click</span><span class="w"> </span><span class="nx">on</span><span class="w"> </span><span class="k">this</span><span class="w"> </span><span class="nx">text</span><span class="o">!&lt;</span><span class="err">/h1&gt;</span>
-</span></code></pre></div>
-</li>
-<li>
-<p><code>onmouseover</code> : le survol de la souris sur un élément.</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="o">&lt;</span><span class="nx">div</span><span class="w"> </span><span class="nx">onmouseover</span><span class="o">=</span><span class="s2">&quot;this.style.backgroundColor = &#39;lightblue&#39;&quot;</span><span class="o">&gt;</span>
-</span></code></pre></div>
-</li>
-<li>
-<p><code>onmouseout</code> : la sortie de la souris d'un élément.</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="o">&lt;</span><span class="nx">div</span><span class="w"> </span><span class="nx">onmouseout</span><span class="o">=</span><span class="s2">&quot;this.style.backgroundColor = &#39;yellow&#39;&quot;</span><span class="o">&gt;</span>
-</span></code></pre></div>
-</li>
-<li>
-<p><code>onmousedown</code> : le maintien du clic appuyé sur un élément.</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="o">&lt;</span><span class="nx">div</span><span class="w"> </span><span class="nx">onmousedown</span><span class="o">=</span><span class="s2">&quot;this.style.color = &#39;white&#39;&quot;</span><span class="o">&gt;</span>
-</span></code></pre></div>
-</li>
-<li>
-<p><code>onmouseup</code> : le relachement du clic de souris.</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="o">&lt;</span><span class="nx">div</span><span class="w"> </span><span class="nx">onmouseup</span><span class="o">=</span><span class="s2">&quot;this.style.color = &#39;blue&#39;&quot;</span><span class="o">&gt;</span>
-</span></code></pre></div>
-</li>
-</ul>
-<h3 id="lignes-a-tester">Lignes à tester<a class="headerlink" href="#lignes-a-tester" title="Permanent link">&num;</a></h3>
-<ul>
-<li>
-<p>changement de la couleur de fond de la page :</p>
-<div class="language-js highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="nb">document</span><span class="p">.</span><span class="nx">body</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">background</span><span class="o">=</span><span class="s2">&quot;red&quot;</span><span class="p">;</span>
-</span></code></pre></div>
-</li>
-<li>
-<p>réinitialisation de la couleur par défaut :</p>
-<div class="language-js highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="nb">document</span><span class="p">.</span><span class="nx">body</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">background</span><span class="o">=</span><span class="s2">&quot;&quot;</span><span class="p">;</span>
-</span></code></pre></div>
-</li>
-<li>
-<p>récupération d'un élément <span class="arithmatex">\(d\)</span>. Cette instruction qui peut remplacer querySelector doit être faite une fois pour que d soit définie, avant de tester les instructions suivantes.</p>
-<div class="language-js highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a><span class="kd">let</span><span class="w"> </span><span class="nx">d</span><span class="o">=</span><span class="nb">document</span><span class="p">.</span><span class="nx">getElementById</span><span class="p">(</span><span class="s2">&quot;valeur&quot;</span><span class="p">);</span><span class="w"> </span><span class="c1">//pour id=&quot;valeur&quot;</span>
-</span></code></pre></div>
-</li>
-<li>
-<p>changement de style de l'élément <span class="arithmatex">\(d\)</span> :</p>
-<div class="language-js highlight"><pre><span></span><code><span id="__span-33-1"><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">color</span><span class="o">=</span><span class="s2">&quot;blue&quot;</span><span class="p">;</span>
-</span><span id="__span-33-2"><a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">fontWeight</span><span class="o">=</span><span class="s2">&quot;bold&quot;</span><span class="p">;</span>
-</span><span id="__span-33-3"><a id="__codelineno-33-3" name="__codelineno-33-3" href="#__codelineno-33-3"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">border</span><span class="o">=</span><span class="s2">&quot;1 pt dashed green&quot;</span>
-</span></code></pre></div>
-</li>
-<li>
-<p>Changement de contenu de l'élément <span class="arithmatex">\(d\)</span> :</p>
-<div class="language-js highlight"><pre><span></span><code><span id="__span-34-1"><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a><span class="nx">d</span><span class="p">.</span><span class="nx">innerHTML</span><span class="o">=</span><span class="s2">&quot;Salut, tu vas bien&quot;</span><span class="p">;</span>
-</span></code></pre></div>
-</li>
-</ul>
-<div class="admonition example">
-<p class="admonition-title">Exercice 7</p>
-<p>Tester les différentes instructions précédentes dans des fonctions.</p>
+<table>
+<thead>
+<tr>
+<th>Ce que l'on veut</th>
+<th>Instruction</th>
+<th>Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Le titre de la page</td>
+<td><code>document.title</code></td>
+<td>une chaîne de caractères</td>
+</tr>
+<tr>
+<td>Un élément précis, par son <code>id</code></td>
+<td><code>document.getElementById('bloc_page')</code></td>
+<td><strong>un</strong> élément</td>
+</tr>
+<tr>
+<td>Tous les éléments d'une classe</td>
+<td><code>document.getElementsByClassName('important')</code></td>
+<td>une <strong>liste</strong> d'éléments</td>
+</tr>
+<tr>
+<td>Tous les éléments d'une balise</td>
+<td><code>document.getElementsByTagName('p')</code></td>
+<td>une <strong>liste</strong> d'éléments</td>
+</tr>
+<tr>
+<td>Le 1er élément correspondant à un sélecteur CSS</td>
+<td><code>document.querySelector('#bloc_page')</code></td>
+<td><strong>un</strong> élément</td>
+</tr>
+<tr>
+<td>Tous les éléments correspondant à un sélecteur CSS</td>
+<td><code>document.querySelectorAll('p.important')</code></td>
+<td>une <strong>liste</strong> d'éléments</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Un <code>id</code> est unique</p>
+<p>Par définition, un <code>id</code> n'est associé qu'à un seul élément de la page.
+C'est pourquoi <code>getElementById</code> renvoie un seul élément.</p>
 </div>
+<div class="admonition note">
+<p class="admonition-title">Sélecteurs CSS</p>
+<p><code>querySelector</code> et <code>querySelectorAll</code> utilisent la même syntaxe que le CSS :
+<code>#bloc_page</code> pour un <code>id</code>, <code>.important</code> pour une classe, <code>p.important</code> pour
+les paragraphes de classe <code>important</code>.</p>
+</div>
+<p><strong>Travailler avec une liste d'éléments.</strong> Quand le résultat est une liste, on
+accède à chaque élément par son indice, en commençant à 0 :</p>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="kd">let</span><span class="w"> </span><span class="nx">paragraphes</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">getElementsByTagName</span><span class="p">(</span><span class="s1">&#39;p&#39;</span><span class="p">);</span>
+</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a><span class="nx">paragraphes</span><span class="p">[</span><span class="mf">0</span><span class="p">].</span><span class="nx">style</span><span class="p">.</span><span class="nx">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;red&#39;</span><span class="p">;</span><span class="w">          </span><span class="c1">// le 1er paragraphe</span>
+</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">paragraphes</span><span class="p">.</span><span class="nx">length</span><span class="p">);</span><span class="w">             </span><span class="c1">// nombre de paragraphes</span>
+</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>
+</span><span id="__span-20-5"><a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a><span class="nb">document</span><span class="p">.</span><span class="nx">querySelectorAll</span><span class="p">(</span><span class="s1">&#39;p.important&#39;</span><span class="p">)[</span><span class="mf">0</span><span class="p">].</span><span class="nx">style</span><span class="p">.</span><span class="nx">backgroundColor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;gold&#39;</span><span class="p">;</span>
+</span></code></pre></div>
+<h4 id="agir-sur-un-element">Agir sur un élément<a class="headerlink" href="#agir-sur-un-element" title="Permanent link">&num;</a></h4>
+<p>Une fois l'élément sélectionné, on modifie ses propriétés :</p>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="kd">let</span><span class="w"> </span><span class="nx">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">getElementById</span><span class="p">(</span><span class="s1">&#39;bloc_page&#39;</span><span class="p">);</span>
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;blue&#39;</span><span class="p">;</span><span class="w">              </span><span class="c1">// couleur du texte</span>
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">fontWeight</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;bold&#39;</span><span class="p">;</span><span class="w">         </span><span class="c1">// gras</span>
+</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">backgroundColor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;lightgrey&#39;</span><span class="p">;</span><span class="w"> </span><span class="c1">// couleur de fond</span>
+</span><span id="__span-21-6"><a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">border</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;1pt dashed green&#39;</span><span class="p">;</span><span class="w"> </span><span class="c1">// bordure</span>
+</span><span id="__span-21-7"><a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;250px&#39;</span><span class="p">;</span><span class="w">             </span><span class="c1">// largeur</span>
+</span><span id="__span-21-8"><a id="__codelineno-21-8" name="__codelineno-21-8" href="#__codelineno-21-8"></a><span class="nx">d</span><span class="p">.</span><span class="nx">innerHTML</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;Salut, tu vas bien&#39;</span><span class="p">;</span><span class="w">  </span><span class="c1">// contenu de l&#39;élément</span>
+</span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Noms des propriétés de style</p>
+<p>En JavaScript, les noms CSS avec un tiret s'écrivent en <strong>camelCase</strong> :
+<code>background-color</code> devient <code>backgroundColor</code>, <code>font-weight</code> devient
+<code>fontWeight</code>. Et chaque propriété attend une valeur adaptée :
+<code>width</code> veut une taille (<code>'250px'</code>), pas une couleur.</p>
+</div>
+<h4 id="reagir-aux-evenements">Réagir aux évènements<a class="headerlink" href="#reagir-aux-evenements" title="Permanent link">&num;</a></h4>
+<p>Un <strong>évènement</strong> est une action de l'utilisateur sur la page (clic, survol...).
+On peut associer du code à un évènement, directement dans la balise HTML :</p>
+<div class="language-html highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="p">&lt;</span><span class="nt">balise</span> <span class="na">onévènement</span><span class="o">=</span><span class="s">&quot;code JavaScript à exécuter&quot;</span><span class="p">&gt;</span>
+</span></code></pre></div>
+<p>Dans ce code, <code>this</code> désigne l'élément sur lequel l'évènement s'est produit.</p>
+<table>
+<thead>
+<tr>
+<th>Évènement</th>
+<th>Se déclenche quand...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>onclick</code></td>
+<td>on clique sur l'élément</td>
+</tr>
+<tr>
+<td><code>ondblclick</code></td>
+<td>on double-clique sur l'élément</td>
+</tr>
+<tr>
+<td><code>onmouseover</code></td>
+<td>la souris <strong>entre</strong> sur l'élément (survol)</td>
+</tr>
+<tr>
+<td><code>onmouseout</code></td>
+<td>la souris <strong>sort</strong> de l'élément</td>
+</tr>
+<tr>
+<td><code>onmousedown</code></td>
+<td>on <strong>appuie</strong> sur le bouton de la souris</td>
+</tr>
+<tr>
+<td><code>onmouseup</code></td>
+<td>on <strong>relâche</strong> le bouton de la souris</td>
+</tr>
+</tbody>
+</table>
+<p>Exemples :</p>
+<div class="language-html highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="p">&lt;</span><span class="nt">h1</span> <span class="na">onclick</span><span class="o">=</span><span class="s">&quot;this.innerHTML = &#39;Ooops!&#39;&quot;</span><span class="p">&gt;</span>Cliquez sur ce texte<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>
+</span><span id="__span-23-3"><a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a><span class="p">&lt;</span><span class="nt">h1</span> <span class="na">ondblclick</span><span class="o">=</span><span class="s">&quot;this.innerHTML = &#39;Ooops! Ooops!&#39;&quot;</span><span class="p">&gt;</span>Double-cliquez sur ce texte<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+</span><span id="__span-23-4"><a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>
+</span><span id="__span-23-5"><a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a><span class="p">&lt;</span><span class="nt">div</span> <span class="na">onmouseover</span><span class="o">=</span><span class="s">&quot;this.style.backgroundColor = &#39;lightblue&#39;&quot;</span>
+</span><span id="__span-23-6"><a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a>     <span class="na">onmouseout</span><span class="o">=</span><span class="s">&quot;this.style.backgroundColor = &#39;yellow&#39;&quot;</span><span class="p">&gt;</span>
+</span><span id="__span-23-7"><a id="__codelineno-23-7" name="__codelineno-23-7" href="#__codelineno-23-7"></a>  Survolez-moi
+</span><span id="__span-23-8"><a id="__codelineno-23-8" name="__codelineno-23-8" href="#__codelineno-23-8"></a><span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+</span><span id="__span-23-9"><a id="__codelineno-23-9" name="__codelineno-23-9" href="#__codelineno-23-9"></a>
+</span><span id="__span-23-10"><a id="__codelineno-23-10" name="__codelineno-23-10" href="#__codelineno-23-10"></a><span class="p">&lt;</span><span class="nt">div</span> <span class="na">onmousedown</span><span class="o">=</span><span class="s">&quot;this.style.color = &#39;white&#39;&quot;</span>
+</span><span id="__span-23-11"><a id="__codelineno-23-11" name="__codelineno-23-11" href="#__codelineno-23-11"></a>     <span class="na">onmouseup</span><span class="o">=</span><span class="s">&quot;this.style.color = &#39;blue&#39;&quot;</span><span class="p">&gt;</span>
+</span><span id="__span-23-12"><a id="__codelineno-23-12" name="__codelineno-23-12" href="#__codelineno-23-12"></a>  Maintenez le clic enfoncé
+</span><span id="__span-23-13"><a id="__codelineno-23-13" name="__codelineno-23-13" href="#__codelineno-23-13"></a><span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
+</span></code></pre></div>
+<h4 id="a-tester-dans-la-console">À tester dans la console<a class="headerlink" href="#a-tester-dans-la-console" title="Permanent link">&num;</a></h4>
+<p>Ouvrez votre page dans le navigateur, puis la console (touche <code>F12</code>, onglet
+<em>Console</em>) et tapez les instructions une à une.</p>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="nb">document</span><span class="p">.</span><span class="nx">body</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">background</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;red&quot;</span><span class="p">;</span><span class="w">   </span><span class="c1">// fond de la page en rouge</span>
+</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a><span class="nb">document</span><span class="p">.</span><span class="nx">body</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">background</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;&quot;</span><span class="p">;</span><span class="w">      </span><span class="c1">// retour à la couleur par défaut</span>
+</span></code></pre></div>
+<p>Pour agir sur un élément précis (ici <code>&lt;p id="valeur"&gt;</code>), commencez par le
+mémoriser dans une variable. Cette ligne doit être exécutée <strong>avant</strong> les suivantes :</p>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="kd">let</span><span class="w"> </span><span class="nx">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">getElementById</span><span class="p">(</span><span class="s2">&quot;valeur&quot;</span><span class="p">);</span>
+</span></code></pre></div>
+<p>Puis testez :</p>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;blue&quot;</span><span class="p">;</span>
+</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">fontWeight</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;bold&quot;</span><span class="p">;</span>
+</span><span id="__span-26-3"><a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a><span class="nx">d</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">border</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;1pt dashed green&quot;</span><span class="p">;</span>
+</span><span id="__span-26-4"><a id="__codelineno-26-4" name="__codelineno-26-4" href="#__codelineno-26-4"></a><span class="nx">d</span><span class="p">.</span><span class="nx">innerHTML</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;Salut, tu vas bien&quot;</span><span class="p">;</span>
+</span></code></pre></div>
+<h4 id="exercice-7">Exercice 7<a class="headerlink" href="#exercice-7" title="Permanent link">&num;</a></h4>
+<p>Créez une page HTML contenant un titre, un paragraphe <code>&lt;p id="valeur"&gt;</code> et
+plusieurs boutons. Pour chaque instruction de la partie « À tester », écrivez
+une <strong>fonction</strong> JavaScript et appelez-la depuis un bouton :</p>
+<div class="language-html highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="p">&lt;</span><span class="nt">button</span> <span class="na">onclick</span><span class="o">=</span><span class="s">&quot;mettreEnRouge()&quot;</span><span class="p">&gt;</span>Fond rouge<span class="p">&lt;/</span><span class="nt">button</span><span class="p">&gt;</span>
+</span></code></pre></div>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="kd">function</span><span class="w"> </span><span class="nx">mettreEnRouge</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a><span class="w">  </span><span class="nb">document</span><span class="p">.</span><span class="nx">body</span><span class="p">.</span><span class="nx">style</span><span class="p">.</span><span class="nx">background</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;red&quot;</span><span class="p">;</span>
+</span><span id="__span-28-3"><a id="__codelineno-28-3" name="__codelineno-28-3" href="#__codelineno-28-3"></a><span class="p">}</span>
+</span></code></pre></div>
 
 
 
